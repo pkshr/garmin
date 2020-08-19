@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+<pcToLineNum>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="3" lineNum="9" pc="268435456" symbol="initialize"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="3" lineNum="10" pc="268435460" symbol="initialize"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="4" lineNum="13" pc="268435483" symbol="onSettingsChanged"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="4" lineNum="14" pc="268435487" symbol="onSettingsChanged"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="5" lineNum="18" pc="268435504" symbol="onStart"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="6" lineNum="22" pc="268435509" symbol="onStop"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="7" lineNum="26" pc="268435514" symbol="getInitialView"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="7" lineNum="27" pc="268435518" symbol="getInitialView"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="9" lineNum="53" pc="268435556" symbol="initialize"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="9" lineNum="54" pc="268435560" symbol="initialize"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="58" pc="268435583" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="61" pc="268435587" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="62" pc="268435606" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="65" pc="268435625" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="66" pc="268435651" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="68" pc="268435664" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="72" pc="268435674" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="73" pc="268435691" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="75" pc="268435707" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="76" pc="268435718" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="80" pc="268435779" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="81" pc="268435828" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="82" pc="268435878" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="83" pc="268435913" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="84" pc="268435948" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="88" pc="268436000" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="90" pc="268436014" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="92" pc="268436028" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="93" pc="268436039" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="97" pc="268436056" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="11" lineNum="105" pc="268436071" symbol="onShow"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="110" pc="268436076" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="112" pc="268436080" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="113" pc="268436097" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="116" pc="268436144" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="117" pc="268436160" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="118" pc="268436176" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="119" pc="268436192" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="120" pc="268436208" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="121" pc="268436276" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="124" pc="268436344" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="125" pc="268436361" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="126" pc="268436371" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="129" pc="268436427" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="130" pc="268436444" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="132" pc="268436460" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="133" pc="268436492" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="135" pc="268436509" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="138" pc="268436519" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="139" pc="268436556" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="140" pc="268436568" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="145" pc="268436621" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="146" pc="268436671" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="147" pc="268436721" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="150" pc="268436771" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="151" pc="268436807" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="154" pc="268436819" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="155" pc="268436832" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="157" pc="268436845" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="159" pc="268436852" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="160" pc="268436909" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="161" pc="268436963" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="162" pc="268437017" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="164" pc="268437068" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="165" pc="268437097" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="166" pc="268437196" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="169" pc="268437298" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="170" pc="268437327" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="171" pc="268437426" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="172" pc="268437528" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="174" pc="268437630" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="13" lineNum="181" pc="268437718" symbol="onHide"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="185" pc="268437723" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="187" pc="268437727" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="188" pc="268437743" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="190" pc="268437765" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="191" pc="268437782" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="192" pc="268437816" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="195" pc="268437863" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="196" pc="268437874" symbol="callback1"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="202" pc="268437896" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="204" pc="268437900" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="205" pc="268437910" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="206" pc="268437944" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="210" pc="268437989" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="211" pc="268437993" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="212" pc="268438003" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="214" pc="268438019" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="215" pc="268438030" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="217" pc="268438051" symbol="onEnterSleep"/>
+</pcToLineNum>
+<symbolTable>
+<entry field="true" id="8388937" symbol="day_of_week"/>
+<entry field="true" id="8389793" method="true" symbol="debug"/>
+<entry id="8389124" method="true" symbol="onUpdate"/>
+<entry field="true" id="8390485" symbol="bluetooth"/>
+<entry field="true" id="8388611" module="true" symbol="Toybox"/>
+<entry field="true" id="8388720" symbol="hour"/>
+<entry id="8388770" module="true" object="true" symbol="Strings"/>
+<entry field="true" id="36" symbol="set_leading_zero"/>
+<entry id="8389280" method="true" symbol="getInitialView"/>
+<entry id="8389377" method="true" symbol="onExitSleep"/>
+<entry id="8388640" module="true" symbol="Lang"/>
+<entry field="true" id="25" symbol="disable"/>
+<entry id="8388769" module="true" object="true" symbol="Rez"/>
+<entry id="8389123" method="true" symbol="onShow"/>
+<entry field="true" id="35" symbol="canvas_r240"/>
+<entry field="true" id="29" symbol="canvas_w"/>
+<entry field="true" id="28" symbol="canvas_h"/>
+<entry field="true" id="8388724" symbol="battery"/>
+<entry id="9" object="true" symbol="LFCApp"/>
+<entry field="true" id="20" symbol="lfc_main"/>
+<entry field="true" id="12" symbol="SCREEN_SHAPE_RECT"/>
+<entry id="8388702" method="true" symbol="initialize"/>
+<entry field="true" id="22" symbol="AppName"/>
+<entry field="true" id="10" symbol="SCREEN_SHAPE_CIRC"/>
+<entry field="true" id="21" symbol="LauncherIcon"/>
+<entry id="8388646" module="true" object="true" symbol="Timer"/>
+<entry id="8389683" method="true" symbol="onSettingsChanged"/>
+<entry field="true" id="8388696" symbol="timer1"/>
+<entry id="8389281" method="true" symbol="onStop"/>
+<entry id="8388771" module="true" object="true" symbol="Drawables"/>
+<entry id="13" object="true" symbol="LFCView"/>
+<entry id="8389122" method="true" symbol="onLayout"/>
+<entry field="true" id="19" symbol="lfc_04"/>
+<entry field="true" id="18" symbol="lfc_03"/>
+<entry field="true" id="17" symbol="lfc_02"/>
+<entry field="true" id="16" symbol="lfc_01"/>
+<entry field="true" id="34" symbol="canvas_tall"/>
+<entry id="8389279" method="true" symbol="onStart"/>
+<entry field="true" id="30" symbol="canvas_shape"/>
+<entry id="8389376" method="true" symbol="onEnterSleep"/>
+<entry id="8388700" method="true" symbol="callback1"/>
+<entry field="true" id="8388939" symbol="day"/>
+<entry field="true" id="37" symbol="b_lfc"/>
+<entry field="true" id="8389338" symbol="minute"/>
+<entry field="true" id="11" symbol="SCREEN_SHAPE_SEMICIRC"/>
+<entry field="true" id="8388938" symbol="month"/>
+<entry id="14" module="true" symbol="Layouts"/>
+<entry field="true" id="23" symbol="timer_timeout"/>
+<entry field="true" id="26" symbol="month_str"/>
+<entry id="8389125" method="true" symbol="onHide"/>
+<entry field="true" id="31" symbol="canvas_rect"/>
+<entry id="8390088" module="true" object="true" symbol="JsonData"/>
+<entry field="true" id="8389850" symbol="count"/>
+<entry field="true" id="27" symbol="vert_layout"/>
+<entry id="15" module="true" symbol="Menus"/>
+<entry field="true" id="33" symbol="canvas_semicirc"/>
+<entry field="true" id="32" symbol="canvas_circ"/>
+<entry field="true" id="24" symbol="timer_steps"/>
+<entry id="8388772" module="true" object="true" symbol="Fonts"/>
+<entry id="8388633" module="true" symbol="ActivityMonitor"/>
+</symbolTable>
+<localVars>
+<entry endPc="268435509" name="state" stackId="1" startPc="268435504"/>
+<entry endPc="268435514" name="state" stackId="1" startPc="268435509"/>
+<entry endPc="268436070" name="deviceSettings" stackId="2" startPc="268435587"/>
+<entry endPc="268436071" name="dc" stackId="1" startPc="268435583"/>
+<entry endPc="268437717" name="dw" stackId="10" startPc="268436080"/>
+<entry endPc="268437717" name="info" stackId="8" startPc="268436080"/>
+<entry endPc="268437717" name="amPM" stackId="7" startPc="268436080"/>
+<entry endPc="268437717" name="date" stackId="3" startPc="268436080"/>
+<entry endPc="268437717" name="deviceSettings" stackId="6" startPc="268436080"/>
+<entry endPc="268437717" name="clockTime" stackId="2" startPc="268436080"/>
+<entry endPc="268437717" name="b_width" stackId="12" startPc="268436080"/>
+<entry endPc="268437717" name="stats" stackId="4" startPc="268436080"/>
+<entry endPc="268437717" name="batteryRaw" stackId="5" startPc="268436080"/>
+<entry endPc="268437717" name="dh" stackId="11" startPc="268436080"/>
+<entry endPc="268437717" name="mySteps" stackId="9" startPc="268436080"/>
+<entry endPc="268437718" name="dc" stackId="1" startPc="268436076"/>
+</localVars>
+<annotations/>
+<dataEntryOffsetMappings>
+<dataEntry offset="87" parentId="" symbolId="globals" type="module"/>
+<dataEntry offset="174" parentId="globals" symbolId="Rez" type="module"/>
+<dataEntry offset="253" parentId="Rez" symbolId="Drawables" type="module"/>
+<dataEntry offset="332" parentId="Rez" symbolId="Menus" type="module"/>
+<dataEntry offset="363" parentId="Rez" symbolId="Fonts" type="module"/>
+<dataEntry offset="394" parentId="Rez" symbolId="Layouts" type="module"/>
+<dataEntry offset="425" parentId="Rez" symbolId="JsonData" type="module"/>
+<dataEntry offset="456" parentId="Rez" symbolId="Strings" type="module"/>
+<dataEntry offset="495" parentId="globals" symbolId="LFCView" type="class"/>
+<dataEntry offset="798" parentId="globals" symbolId="LFCApp" type="class"/>
+</dataEntryOffsetMappings>
+<functions>
+<functionEntry accessMode="public" name="initialize" parent="LFCApp">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onSettingsChanged" parent="LFCApp">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onStart" parent="LFCApp">
+<param id="state"/>
+<documentation><![CDATA[<div class="description"> onStart() is called on application start up<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="onStop" parent="LFCApp">
+<param id="state"/>
+<documentation><![CDATA[<div class="description"> onStop() is called when your application is exiting<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="getInitialView" parent="LFCApp">
+<documentation><![CDATA[<div class="description"> Return the initial view of your application here<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="initialize" parent="LFCView">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onLayout" parent="LFCView">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onShow" parent="LFCView">
+<documentation><![CDATA[<div class="description"> Called when this View is brought to the foreground. Restore<br/> the state of this View and prepare it to be shown. This includes<br/> loading resources into memory.<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="onUpdate" parent="LFCView">
+<param id="dc"/>
+<documentation><![CDATA[<div class="description"> Update the view<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="onHide" parent="LFCView">
+<documentation><![CDATA[<div class="description"> Called when this View is removed from the screen. Save the<br/> state of this View here. This includes freeing resources from<br/> memory.<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="callback1" parent="LFCView">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onExitSleep" parent="LFCView">
+<documentation><![CDATA[<div class="description"> The user has just looked at their watch. Timers and animations may be started here.<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="onEnterSleep" parent="LFCView">
+<documentation><![CDATA[<div class="description"> Terminate any active timers and prepare for slow updates.<br/></div>]]></documentation>
+</functionEntry>
+</functions>
+</debugInfo>
