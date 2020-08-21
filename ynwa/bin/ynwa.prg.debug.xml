@@ -1,96 +1,147 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <debugInfo>
 <pcToLineNum>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="3" lineNum="9" pc="268435456" symbol="initialize"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="3" lineNum="10" pc="268435460" symbol="initialize"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="4" lineNum="13" pc="268435483" symbol="onSettingsChanged"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="4" lineNum="14" pc="268435487" symbol="onSettingsChanged"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="5" lineNum="18" pc="268435504" symbol="onStart"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="6" lineNum="22" pc="268435509" symbol="onStop"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="7" lineNum="26" pc="268435514" symbol="getInitialView"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCApp.mc" id="7" lineNum="27" pc="268435518" symbol="getInitialView"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="9" lineNum="53" pc="268435556" symbol="initialize"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="9" lineNum="54" pc="268435560" symbol="initialize"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="58" pc="268435583" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="61" pc="268435587" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="62" pc="268435606" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="65" pc="268435625" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="66" pc="268435651" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="68" pc="268435664" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="72" pc="268435674" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="73" pc="268435691" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="75" pc="268435707" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="76" pc="268435718" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="80" pc="268435779" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="81" pc="268435828" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="82" pc="268435878" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="83" pc="268435913" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="84" pc="268435948" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="88" pc="268436000" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="90" pc="268436014" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="92" pc="268436028" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="93" pc="268436039" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="10" lineNum="97" pc="268436056" symbol="onLayout"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="11" lineNum="105" pc="268436071" symbol="onShow"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="110" pc="268436076" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="112" pc="268436080" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="113" pc="268436097" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="116" pc="268436144" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="117" pc="268436160" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="118" pc="268436176" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="119" pc="268436192" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="120" pc="268436208" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="121" pc="268436276" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="124" pc="268436344" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="125" pc="268436361" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="126" pc="268436371" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="129" pc="268436427" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="130" pc="268436444" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="132" pc="268436460" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="133" pc="268436492" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="135" pc="268436509" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="138" pc="268436519" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="139" pc="268436556" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="140" pc="268436568" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="145" pc="268436621" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="146" pc="268436671" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="147" pc="268436721" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="150" pc="268436771" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="151" pc="268436807" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="154" pc="268436819" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="155" pc="268436832" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="157" pc="268436845" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="159" pc="268436852" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="160" pc="268436909" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="161" pc="268436963" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="162" pc="268437017" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="164" pc="268437068" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="165" pc="268437097" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="166" pc="268437196" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="169" pc="268437298" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="170" pc="268437327" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="171" pc="268437426" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="172" pc="268437528" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="12" lineNum="174" pc="268437630" symbol="onUpdate"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="13" lineNum="181" pc="268437718" symbol="onHide"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="185" pc="268437723" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="187" pc="268437727" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="188" pc="268437743" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="190" pc="268437765" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="191" pc="268437782" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="192" pc="268437816" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="195" pc="268437863" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="14" lineNum="196" pc="268437874" symbol="callback1"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="202" pc="268437896" symbol="onExitSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="204" pc="268437900" symbol="onExitSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="205" pc="268437910" symbol="onExitSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="15" lineNum="206" pc="268437944" symbol="onExitSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="210" pc="268437989" symbol="onEnterSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="211" pc="268437993" symbol="onEnterSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="212" pc="268438003" symbol="onEnterSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="214" pc="268438019" symbol="onEnterSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="215" pc="268438030" symbol="onEnterSleep"/>
-<entry filename="/Users/pshrestha/eclipse-workspace/ynwa/source/LFCView.mc" id="16" lineNum="217" pc="268438051" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="3" lineNum="64" pc="268435456" symbol="initialize"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="3" lineNum="65" pc="268435460" symbol="initialize"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="69" pc="268435483" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="72" pc="268435487" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="73" pc="268435506" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="76" pc="268435525" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="77" pc="268435551" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="79" pc="268435564" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="83" pc="268435574" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="84" pc="268435591" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="86" pc="268435607" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="87" pc="268435618" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="91" pc="268435679" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="92" pc="268435728" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="93" pc="268435778" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="94" pc="268435813" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="95" pc="268435848" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="99" pc="268435900" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="101" pc="268435914" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="103" pc="268435928" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="104" pc="268435939" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="108" pc="268435956" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="111" pc="268435970" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="112" pc="268435989" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="4" lineNum="114" pc="268436008" symbol="onLayout"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="5" lineNum="122" pc="268436022" symbol="onShow"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="127" pc="268436027" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="129" pc="268436031" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="130" pc="268436048" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="133" pc="268436095" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="134" pc="268436111" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="135" pc="268436127" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="136" pc="268436143" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="137" pc="268436159" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="138" pc="268436227" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="141" pc="268436295" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="142" pc="268436312" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="143" pc="268436322" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="146" pc="268436378" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="147" pc="268436395" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="149" pc="268436411" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="150" pc="268436443" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="152" pc="268436460" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="155" pc="268436470" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="156" pc="268436507" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="157" pc="268436519" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="162" pc="268436572" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="163" pc="268436622" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="164" pc="268436672" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="167" pc="268436722" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="168" pc="268436758" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="172" pc="268436770" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="173" pc="268436827" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="174" pc="268436887" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="175" pc="268436947" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="177" pc="268437010" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="178" pc="268437039" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="179" pc="268437150" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="182" pc="268437270" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="183" pc="268437299" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="184" pc="268437410" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="185" pc="268437530" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="187" pc="268437650" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="6" lineNum="189" pc="268437749" symbol="onUpdate"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="7" lineNum="197" pc="268437801" symbol="onHide"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="201" pc="268437806" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="203" pc="268437810" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="204" pc="268437826" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="206" pc="268437848" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="207" pc="268437865" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="208" pc="268437899" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="211" pc="268437946" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="8" lineNum="212" pc="268437957" symbol="callback1"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="9" lineNum="218" pc="268437979" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="9" lineNum="220" pc="268437983" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="9" lineNum="221" pc="268437993" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="9" lineNum="222" pc="268438027" symbol="onExitSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="10" lineNum="226" pc="268438072" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="10" lineNum="227" pc="268438076" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="10" lineNum="228" pc="268438086" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="10" lineNum="230" pc="268438102" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="10" lineNum="231" pc="268438113" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="10" lineNum="233" pc="268438134" symbol="onEnterSleep"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="237" pc="268438151" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="239" pc="268438155" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="241" pc="268438181" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="243" pc="268438181" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="244" pc="268438197" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="246" pc="268438213" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="248" pc="268438224" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="249" pc="268438234" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="250" pc="268438244" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="251" pc="268438254" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="252" pc="268438264" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="253" pc="268438274" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="254" pc="268438284" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="258" pc="268438297" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="259" pc="268438307" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="260" pc="268438317" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="261" pc="268438327" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="262" pc="268438337" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="263" pc="268438347" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="264" pc="268438357" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="267" pc="268438367" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="11" lineNum="277" pc="268438959" symbol="drawHand"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="281" pc="268438974" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="283" pc="268438978" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="285" pc="268439004" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="286" pc="268439020" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="288" pc="268439036" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="289" pc="268439044" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="290" pc="268439065" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="292" pc="268439086" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="299" pc="268439290" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="301" pc="268439308" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="302" pc="268439339" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="303" pc="268439370" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="12" lineNum="306" pc="268439420" symbol="drawHash"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="310" pc="268439435" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="312" pc="268439439" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="315" pc="268439439" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="316" pc="268439458" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="319" pc="268439489" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="320" pc="268439537" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="323" pc="268439585" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="324" pc="268439595" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="328" pc="268439620" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="329" pc="268439668" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="340" pc="268439716" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="341" pc="268439744" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="342" pc="268439789" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="343" pc="268439817" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCView.mc" id="13" lineNum="344" pc="268439862" symbol="drawHands"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="15" lineNum="9" pc="268439908" symbol="initialize"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="15" lineNum="10" pc="268439912" symbol="initialize"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="16" lineNum="13" pc="268439935" symbol="onSettingsChanged"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="16" lineNum="14" pc="268439939" symbol="onSettingsChanged"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="17" lineNum="18" pc="268439956" symbol="onStart"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="18" lineNum="22" pc="268439961" symbol="onStop"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="19" lineNum="26" pc="268439966" symbol="getInitialView"/>
+<entry filename="/Users/pshrestha/GITSRC_PKSHR/garmin/ynwa/source/LFCApp.mc" id="19" lineNum="27" pc="268439970" symbol="getInitialView"/>
 </pcToLineNum>
 <symbolTable>
 <entry field="true" id="8388937" symbol="day_of_week"/>
@@ -99,6 +150,7 @@
 <entry field="true" id="8390485" symbol="bluetooth"/>
 <entry field="true" id="8388611" module="true" symbol="Toybox"/>
 <entry field="true" id="8388720" symbol="hour"/>
+<entry id="47" method="true" symbol="drawHands"/>
 <entry id="8388770" module="true" object="true" symbol="Strings"/>
 <entry field="true" id="36" symbol="set_leading_zero"/>
 <entry id="8389280" method="true" symbol="getInitialView"/>
@@ -111,19 +163,22 @@
 <entry field="true" id="29" symbol="canvas_w"/>
 <entry field="true" id="28" symbol="canvas_h"/>
 <entry field="true" id="8388724" symbol="battery"/>
-<entry id="9" object="true" symbol="LFCApp"/>
+<entry id="13" object="true" symbol="LFCApp"/>
 <entry field="true" id="20" symbol="lfc_main"/>
-<entry field="true" id="12" symbol="SCREEN_SHAPE_RECT"/>
+<entry field="true" id="11" symbol="SCREEN_SHAPE_RECT"/>
+<entry id="46" method="true" symbol="drawHash"/>
 <entry id="8388702" method="true" symbol="initialize"/>
 <entry field="true" id="22" symbol="AppName"/>
-<entry field="true" id="10" symbol="SCREEN_SHAPE_CIRC"/>
+<entry id="45" method="true" symbol="drawHand"/>
+<entry field="true" id="9" symbol="SCREEN_SHAPE_CIRC"/>
 <entry field="true" id="21" symbol="LauncherIcon"/>
 <entry id="8388646" module="true" object="true" symbol="Timer"/>
 <entry id="8389683" method="true" symbol="onSettingsChanged"/>
 <entry field="true" id="8388696" symbol="timer1"/>
+<entry field="true" id="43" symbol="colorHandLine"/>
 <entry id="8389281" method="true" symbol="onStop"/>
 <entry id="8388771" module="true" object="true" symbol="Drawables"/>
-<entry id="13" object="true" symbol="LFCView"/>
+<entry id="12" object="true" symbol="LFCView"/>
 <entry id="8389122" method="true" symbol="onLayout"/>
 <entry field="true" id="19" symbol="lfc_04"/>
 <entry field="true" id="18" symbol="lfc_03"/>
@@ -134,10 +189,12 @@
 <entry field="true" id="30" symbol="canvas_shape"/>
 <entry id="8389376" method="true" symbol="onEnterSleep"/>
 <entry id="8388700" method="true" symbol="callback1"/>
+<entry field="true" id="41" symbol="background_color"/>
 <entry field="true" id="8388939" symbol="day"/>
 <entry field="true" id="37" symbol="b_lfc"/>
 <entry field="true" id="8389338" symbol="minute"/>
-<entry field="true" id="11" symbol="SCREEN_SHAPE_SEMICIRC"/>
+<entry field="true" id="10" symbol="SCREEN_SHAPE_SEMICIRC"/>
+<entry field="true" id="44" symbol="colorHandFill"/>
 <entry field="true" id="8388938" symbol="month"/>
 <entry id="14" module="true" symbol="Layouts"/>
 <entry field="true" id="23" symbol="timer_timeout"/>
@@ -149,28 +206,66 @@
 <entry field="true" id="27" symbol="vert_layout"/>
 <entry id="15" module="true" symbol="Menus"/>
 <entry field="true" id="33" symbol="canvas_semicirc"/>
+<entry field="true" id="42" symbol="showSeconds"/>
 <entry field="true" id="32" symbol="canvas_circ"/>
+<entry field="true" id="38" symbol="dw"/>
 <entry field="true" id="24" symbol="timer_steps"/>
+<entry field="true" id="39" symbol="dh"/>
 <entry id="8388772" module="true" object="true" symbol="Fonts"/>
 <entry id="8388633" module="true" symbol="ActivityMonitor"/>
+<entry field="true" id="40" symbol="b_width"/>
 </symbolTable>
 <localVars>
-<entry endPc="268435509" name="state" stackId="1" startPc="268435504"/>
-<entry endPc="268435514" name="state" stackId="1" startPc="268435509"/>
-<entry endPc="268436070" name="deviceSettings" stackId="2" startPc="268435587"/>
-<entry endPc="268436071" name="dc" stackId="1" startPc="268435583"/>
-<entry endPc="268437717" name="dw" stackId="10" startPc="268436080"/>
-<entry endPc="268437717" name="info" stackId="8" startPc="268436080"/>
-<entry endPc="268437717" name="amPM" stackId="7" startPc="268436080"/>
-<entry endPc="268437717" name="date" stackId="3" startPc="268436080"/>
-<entry endPc="268437717" name="deviceSettings" stackId="6" startPc="268436080"/>
-<entry endPc="268437717" name="clockTime" stackId="2" startPc="268436080"/>
-<entry endPc="268437717" name="b_width" stackId="12" startPc="268436080"/>
-<entry endPc="268437717" name="stats" stackId="4" startPc="268436080"/>
-<entry endPc="268437717" name="batteryRaw" stackId="5" startPc="268436080"/>
-<entry endPc="268437717" name="dh" stackId="11" startPc="268436080"/>
-<entry endPc="268437717" name="mySteps" stackId="9" startPc="268436080"/>
-<entry endPc="268437718" name="dc" stackId="1" startPc="268436076"/>
+<entry endPc="268436021" name="deviceSettings" stackId="2" startPc="268435487"/>
+<entry endPc="268436022" name="dc" stackId="1" startPc="268435483"/>
+<entry endPc="268437800" name="deviceSettings" stackId="6" startPc="268436031"/>
+<entry endPc="268437800" name="batteryRaw" stackId="5" startPc="268436031"/>
+<entry endPc="268437800" name="date" stackId="3" startPc="268436031"/>
+<entry endPc="268437800" name="amPM" stackId="7" startPc="268436031"/>
+<entry endPc="268437800" name="stats" stackId="4" startPc="268436031"/>
+<entry endPc="268437800" name="clockTime" stackId="2" startPc="268436031"/>
+<entry endPc="268437800" name="info" stackId="8" startPc="268436031"/>
+<entry endPc="268437800" name="mySteps" stackId="9" startPc="268436031"/>
+<entry endPc="268437801" name="dc" stackId="1" startPc="268436027"/>
+<entry endPc="268438973" name="r4" stackId="10" startPc="268438155"/>
+<entry endPc="268438973" name="r3" stackId="9" startPc="268438155"/>
+<entry endPc="268438973" name="length" stackId="6" startPc="268438155"/>
+<entry endPc="268438973" name="r2" stackId="8" startPc="268438155"/>
+<entry endPc="268438973" name="r1" stackId="7" startPc="268438155"/>
+<entry endPc="268438973" name="centerY" stackId="14" startPc="268438155"/>
+<entry endPc="268438973" name="centerX" stackId="13" startPc="268438155"/>
+<entry endPc="268438973" name="deflect2" stackId="12" startPc="268438155"/>
+<entry endPc="268438973" name="deflect1" stackId="11" startPc="268438155"/>
+<entry endPc="268438973" name="coords" stackId="15" startPc="268438155"/>
+<entry endPc="268438974" name="dc" stackId="1" startPc="268438151"/>
+<entry endPc="268438974" name="handColour" stackId="5" startPc="268438151"/>
+<entry endPc="268438974" name="width" stackId="4" startPc="268438151"/>
+<entry endPc="268438974" name="angle" stackId="2" startPc="268438151"/>
+<entry endPc="268438974" name="whichHand" stackId="3" startPc="268438151"/>
+<entry endPc="268439407" name="x" stackId="14" startPc="268439308"/>
+<entry endPc="268439407" name="y" stackId="15" startPc="268439308"/>
+<entry endPc="268439420" name="i" stackId="13" startPc="268439308"/>
+<entry endPc="268439434" name="result" stackId="9" startPc="268438978"/>
+<entry endPc="268439434" name="sin" stackId="11" startPc="268438978"/>
+<entry endPc="268439434" name="coords" stackId="12" startPc="268438978"/>
+<entry endPc="268439434" name="cos" stackId="10" startPc="268438978"/>
+<entry endPc="268439434" name="centerY" stackId="8" startPc="268438978"/>
+<entry endPc="268439434" name="centerX" stackId="7" startPc="268438978"/>
+<entry endPc="268439435" name="dc" stackId="1" startPc="268438974"/>
+<entry endPc="268439435" name="handColour" stackId="6" startPc="268438974"/>
+<entry endPc="268439435" name="width" stackId="4" startPc="268438974"/>
+<entry endPc="268439435" name="length" stackId="3" startPc="268438974"/>
+<entry endPc="268439435" name="overheadLine" stackId="5" startPc="268438974"/>
+<entry endPc="268439435" name="angle" stackId="2" startPc="268438974"/>
+<entry endPc="268439907" name="hour" stackId="5" startPc="268439439"/>
+<entry endPc="268439907" name="min" stackId="6" startPc="268439439"/>
+<entry endPc="268439907" name="sec" stackId="7" startPc="268439439"/>
+<entry endPc="268439908" name="dc" stackId="1" startPc="268439435"/>
+<entry endPc="268439908" name="clock_min" stackId="3" startPc="268439435"/>
+<entry endPc="268439908" name="clock_hour" stackId="2" startPc="268439435"/>
+<entry endPc="268439908" name="clock_sec" stackId="4" startPc="268439435"/>
+<entry endPc="268439961" name="state" stackId="1" startPc="268439956"/>
+<entry endPc="268439966" name="state" stackId="1" startPc="268439961"/>
 </localVars>
 <annotations/>
 <dataEntryOffsetMappings>
@@ -182,27 +277,10 @@
 <dataEntry offset="394" parentId="Rez" symbolId="Layouts" type="module"/>
 <dataEntry offset="425" parentId="Rez" symbolId="JsonData" type="module"/>
 <dataEntry offset="456" parentId="Rez" symbolId="Strings" type="module"/>
-<dataEntry offset="495" parentId="globals" symbolId="LFCView" type="class"/>
-<dataEntry offset="798" parentId="globals" symbolId="LFCApp" type="class"/>
+<dataEntry offset="495" parentId="globals" symbolId="LFCApp" type="class"/>
+<dataEntry offset="574" parentId="globals" symbolId="LFCView" type="class"/>
 </dataEntryOffsetMappings>
 <functions>
-<functionEntry accessMode="public" name="initialize" parent="LFCApp">
-<documentation/>
-</functionEntry>
-<functionEntry accessMode="public" name="onSettingsChanged" parent="LFCApp">
-<documentation/>
-</functionEntry>
-<functionEntry accessMode="public" name="onStart" parent="LFCApp">
-<param id="state"/>
-<documentation><![CDATA[<div class="description"> onStart() is called on application start up<br/></div>]]></documentation>
-</functionEntry>
-<functionEntry accessMode="public" name="onStop" parent="LFCApp">
-<param id="state"/>
-<documentation><![CDATA[<div class="description"> onStop() is called when your application is exiting<br/></div>]]></documentation>
-</functionEntry>
-<functionEntry accessMode="public" name="getInitialView" parent="LFCApp">
-<documentation><![CDATA[<div class="description"> Return the initial view of your application here<br/></div>]]></documentation>
-</functionEntry>
 <functionEntry accessMode="public" name="initialize" parent="LFCView">
 <documentation/>
 </functionEntry>
@@ -228,6 +306,47 @@
 </functionEntry>
 <functionEntry accessMode="public" name="onEnterSleep" parent="LFCView">
 <documentation><![CDATA[<div class="description"> Terminate any active timers and prepare for slow updates.<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="drawHand" parent="LFCView">
+<param id="dc"/>
+<param id="angle"/>
+<param id="whichHand"/>
+<param id="width"/>
+<param id="handColour"/>
+<documentation><![CDATA[<div class="description"> Draw the watch hand<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="drawHash" parent="LFCView">
+<param id="dc"/>
+<param id="angle"/>
+<param id="length"/>
+<param id="width"/>
+<param id="overheadLine"/>
+<param id="handColour"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="drawHands" parent="LFCView">
+<param id="dc"/>
+<param id="clock_hour"/>
+<param id="clock_min"/>
+<param id="clock_sec"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="initialize" parent="LFCApp">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onSettingsChanged" parent="LFCApp">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onStart" parent="LFCApp">
+<param id="state"/>
+<documentation><![CDATA[<div class="description"> onStart() is called on application start up<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="onStop" parent="LFCApp">
+<param id="state"/>
+<documentation><![CDATA[<div class="description"> onStop() is called when your application is exiting<br/></div>]]></documentation>
+</functionEntry>
+<functionEntry accessMode="public" name="getInitialView" parent="LFCApp">
+<documentation><![CDATA[<div class="description"> Return the initial view of your application here<br/></div>]]></documentation>
 </functionEntry>
 </functions>
 </debugInfo>
